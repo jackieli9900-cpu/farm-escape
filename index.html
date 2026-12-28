@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Farm Escape: Carrot & Tomato — Tina's original co-op game design concept, presented as an interactive portfolio prototype.">
+  <meta name="theme-color" content="#f6f5ed">
+  <title>Farm Escape: Carrot &amp; Tomato — A game design concept by Tina</title>
+  <link rel="icon" href="assets/tina_original/tomato-green-crop.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="Farm Escape — Home"><img class="site-logo" src="assets/derived/farm-escape-logo.png" width="751" height="273" alt="Farm Escape" title="Adapted from Tina's original logo artwork; title typography assisted by Codex"></a>
+      <nav aria-label="Project sections">
+        <a class="nav-link" href="#home" data-section-link="home"><span class="nav-number">01</span> Home</a>
+        <a class="nav-link" href="#characters" data-section-link="characters"><span class="nav-number">02</span> Characters</a>
+        <a class="nav-link" href="#gameplay" data-section-link="gameplay"><span class="nav-number">03</span> Gameplay</a>
+        <a class="nav-link" href="#level-map" data-section-link="level-map"><span class="nav-number">04</span> Level 1 Map</a>
+        <a class="nav-link" href="#process" data-section-link="process"><span class="nav-number">05</span> Process</a>
+      </nav>
+      <span class="header-credit">A project by <strong>Tina</strong></span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="home-section" aria-labelledby="home-title">
+      <figure id="gameplay-concept-preview" class="concept-preview-player">
+        <video id="concept-preview-video" controls autoplay muted loop playsinline preload="metadata" width="1920" height="1080" poster="assets/video/Farm-Escape-V3-Cover.png" aria-label="Farm Escape sixty-second silent gameplay concept preview" aria-describedby="concept-preview-description">
+            <source src="assets/video/Farm-Escape-V3-60s.mp4" type="video/mp4">
+            <a href="assets/video/Farm-Escape-V3-60s.mp4">Open the concept preview video</a>
+          </video>
+        <figcaption class="container">
+          <span><strong>Gameplay concept</strong> · 60 seconds · Silent animation</span>
+          <button class="replay" hidden type="button" aria-controls="concept-preview-video">↻ Replay</button>
+          <a href="assets/video/Farm-Escape-V3-60s.mp4" download>Download MP4 ↗</a>
+        </figcaption>
+      </figure>
+      <div class="chapter-divider"><div class="container"><span class="chapter-number">01</span><span class="chapter-label">HOME / GAME INTRODUCTION</span><span class="chapter-tail" aria-hidden="true"><i class="active"></i><i></i><i></i><i></i><i></i></span></div></div>
+      <div class="home-main container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="tiny-line" aria-hidden="true"></span> ORIGINAL GAME DESIGN &nbsp; / &nbsp; 2026</p>
+          <h1 id="home-title">Farm Escape<span class="title-subtitle"><span aria-hidden="true">:</span> Carrot &amp; Tomato</span></h1>
+          <p class="hero-tagline">Two little vegetables.<br>One big escape.</p>
+          <p class="hero-description" id="concept-preview-description">In this 2D co-op puzzle concept, Tomato helps Carrot bounce up to the star. They split up to collect all 12 coins above and below ground, then escape together.</p>
+          <a class="primary-button" href="#characters">Start exploring <span aria-hidden="true">↗</span></a>
+          <p class="prototype-note"><span class="status-dot" aria-hidden="true"></span> Interactive portfolio prototype <span aria-hidden="true">·</span> Not a playable game</p>
+        </div>
+        <figure class="hero-art">
+          <div class="art-mat">
+            <img class="hero-image" src="assets/tina_original/home-original-crop.png" width="1035" height="1090" fetchpriority="high" alt="Tina's original illustration of a green tomato and a pink carrot standing together in a bright, hand-painted farm landscape.">
+            <span class="art-label">THE ADVENTURE STARTS WITH TWO.</span>
+          </div>
+          <figcaption><span><span class="caption-index">FIG. 01</span> Original world &amp; character study<br><span class="art-metadata">Digital illustration · 2026</span></span><a href="assets/tina_original/intro_home-english.png" title="Original artwork with English annotations; Chinese original preserved" target="_blank" rel="noopener">Original artwork <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </div>
+      <div class="home-bottom container">
+        <dl class="project-metadata">
+          <div><dt>THE IDEA</dt><dd>Different abilities. Shared progress.</dd></div>
+          <div><dt>THE MEDIUM</dt><dd>Digital illustration + interactive web</dd></div>
+          <div><dt>THE CREATOR</dt><dd>Tina <span class="muted">/ Concept, art &amp; game design</span></dd></div>
+        </dl>
+        <p class="home-contribution">Original concept, characters, artwork, mechanics and level design by Tina. Animation assisted by GPT and Codex. Website layout and frontend assisted by Codex.</p>
+      </div>
+      </section>
+
+    <section id="characters" class="characters-section" aria-labelledby="characters-heading"><div class="chapter-divider"><div class="container"><span class="chapter-number">02</span><span class="chapter-label">CHARACTERS &amp; ABILITIES</span><span class="chapter-tail" aria-hidden="true"><i></i><i class="active"></i><i></i><i></i><i></i></span></div></div>
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="section-index">02</span> CHARACTERS &amp; ABILITIES</p>
+            <h2 id="characters-heading">Better <em>together.</em></h2>
+          </div>
+          <p>Tomato creates opportunities.<br>Carrot opens new paths.<br><span class="muted">Neither can escape alone.</span></p>
+        </div>
+
+        <div class="character-tabs" data-character-tabs hidden aria-label="Choose a character">
+          <button id="tab-tomato" class="character-tab" type="button" data-character="tomato">
+            <span class="tab-portrait"><img src="assets/tina_original/tomato-green-crop.png" alt="" width="450" height="515"></span>
+            <span><span class="tab-number">P1 / THE SUPPORT</span><span class="tab-name">Tomato</span></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button id="tab-carrot" class="character-tab" type="button" data-character="carrot">
+            <span class="tab-portrait carrot-tab"><img src="assets/tina_original/carrot-crop.png" alt="" width="270" height="545"></span>
+            <span><span class="tab-number">P2 / THE EXPLORER</span><span class="tab-name">Carrot</span></span>
+            <span class="tab-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <article class="character-panel" id="panel-tomato" aria-labelledby="tomato-title">
+          <div class="character-studio">
+            <div class="studio-topline"><span>ORIGINAL CHARACTER STUDY</span><span>P1</span></div>
+            <p class="art-metadata">Digital illustration · 2026</p>
+            <div class="character-artwork">
+              <figure class="form-study" id="tomato-green-study">
+                <img src="assets/tina_original/tomato-green-crop.png" width="450" height="515" alt="Tina's original green Tomato drawing, with a round body, teal leaves and small arms and legs.">
+                <figcaption>Green Tomato</figcaption>
+              </figure>
+              <figure class="form-study" id="tomato-red-study">
+                <img src="assets/tina_original/tomato-red-crop.png" width="500" height="610" alt="Tina's original red Tomato drawing: the larger, mature form with the same leafy silhouette.">
+                <figcaption>Red Tomato</figcaption>
+              </figure>
+            </div>
+            <div class="form-controls" data-form-controls hidden role="group" aria-label="View Tomato form studies">
+              <button type="button" data-form="green" aria-controls="tomato-green-study ability-green" aria-pressed="true"><span class="form-dot green" aria-hidden="true"></span>Green form</button>
+              <button type="button" data-form="red" aria-controls="tomato-red-study ability-red" aria-pressed="false"><span class="form-dot red" aria-hidden="true"></span>Red form</button>
+            </div>
+            <p class="studio-note">Select a form to view its original artwork and matching ability. This is a portfolio presentation.</p>
+            <a class="source-link" href="assets/tina_original/character_tomato-source.jpg" target="_blank" rel="noopener">View original character sheet <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="character-content">
+            <p class="eyebrow character-role">P1 &nbsp; / &nbsp; THE SUPPORT</p>
+            <h3 id="tomato-title">Meet Tomato<span aria-hidden="true">.</span></h3>
+            <p class="character-intro">A small partner with a big role. Tomato creates bouncing platforms that help both characters reach higher ground and cross gaps.</p>
+            <aside class="partner-note" aria-labelledby="tomato-design-title"><img src="assets/tina_original/carrot-crop.png" alt="" width="270" height="545"><div><span class="partner-note-label">WHY TWO CHARACTERS?</span><h4 id="tomato-design-title">Two characters, one shared solution.</h4><p>Tomato creates opportunities for movement, while Carrot opens paths that Tomato cannot access alone. Their different abilities encourage players to cooperate and solve puzzles together.</p></div></aside>
+            <div class="abilities">
+              <p class="abilities-label">EXPLORE THE ABILITIES <span>Click to expand</span></p>
+              <details id="ability-green" open>
+                <summary><span class="ability-number">01</span><span class="ability-title">Green Juice Trampoline</span><span class="ability-scope">Level 1</span><span class="ability-toggle" aria-hidden="true"></span></summary>
+                <div class="ability-body"><p>Spray green juice onto the ground to create a bouncy trampoline. Carrot uses it to reach the upper platform and collect the star; Tomato can use trampolines too.</p><p class="ability-limit"><strong>Needs a partner:</strong> Only Carrot can open the underground route to reach the two coins below.</p></div>
+              </details>
+              <details id="ability-red">
+                <summary><span class="ability-number">02</span><span class="ability-title">Red Juice</span><span class="ability-scope wider">Wider concept</span><span class="ability-toggle" aria-hidden="true"></span></summary>
+                <div class="ability-body"><p>Red juice can activate mechanisms or challenge enemies in the wider game concept.</p><p class="ability-limit">This is not a required step in the confirmed Level 1 route.</p></div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article class="character-panel carrot-panel" id="panel-carrot" aria-labelledby="carrot-title">
+          <div class="character-studio">
+            <div class="studio-topline"><span>ORIGINAL CHARACTER STUDY</span><span>P2</span></div>
+            <p class="art-metadata">Digital illustration · 2026</p>
+            <div class="character-artwork">
+              <figure class="form-study carrot-study"><img src="assets/tina_original/carrot-crop.png" width="270" height="545" alt="Tina's original pink Carrot drawing, with a tapered body, bright teal leaves and two small legs."><figcaption>Carrot</figcaption></figure>
+            </div>
+            <p class="studio-note">Built for high platforms and hidden underground routes.</p>
+            <a class="source-link" href="assets/tina_original/character_carrot-source.jpg" target="_blank" rel="noopener">View original character sheet <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="character-content">
+            <p class="eyebrow character-role">P2 &nbsp; / &nbsp; THE EXPLORER</p>
+            <h3 id="carrot-title">Meet Carrot<span aria-hidden="true">.</span></h3>
+            <p class="character-intro">The movement-focused partner. Carrot explores above and below ground, then gains the power to break through obstacles.</p>
+            <aside class="partner-note" aria-labelledby="carrot-design-title"><img src="assets/tina_original/tomato-green-crop.png" alt="" width="450" height="515"><div><span class="partner-note-label">WHY TWO CHARACTERS?</span><h4 id="carrot-design-title">Two characters, one shared solution.</h4><p>Tomato creates opportunities for movement, while Carrot opens paths that Tomato cannot access alone. Their different abilities encourage players to cooperate and solve puzzles together.</p></div></aside>
+            <div class="abilities">
+              <p class="abilities-label">EXPLORE THE ABILITIES <span>Click to expand</span></p>
+              <details open>
+                <summary><span class="ability-number">01</span><span class="ability-title">Triple Jump</span><span class="ability-scope">Movement</span><span class="ability-toggle" aria-hidden="true"></span></summary>
+                <div class="ability-body"><p>Use three jumps to reach high positions. Tomato's green-juice trampoline helps Carrot reach the star on the upper platform.</p><p class="ability-limit"><strong>Needs a partner:</strong> Carrot cannot create trampolines or shoot juice. It relies on Tomato's support abilities.</p></div>
+              </details>
+              <details>
+                <summary><span class="ability-number">02</span><span class="ability-title">Burrow</span><span class="ability-scope">Movement</span><span class="ability-toggle" aria-hidden="true"></span></summary>
+                <div class="ability-body"><p>Travel through hidden underground tunnels. In Level 1, the underground route must first be opened using Ground Pound.</p></div>
+              </details>
+              <details>
+                <summary><span class="ability-number">03</span><span class="ability-title">Ground Pound</span><span class="ability-scope star-scope">Star unlock</span><span class="ability-toggle" aria-hidden="true"></span></summary>
+                <div class="ability-body"><p>Unlocked after collecting a star. This heavy smash can break rock barriers and open new underground paths.</p><p class="ability-limit">Ground Pound belongs to Carrot. It is not available before the star is collected.</p></div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <div class="section-bottom"><p><span class="status-dot" aria-hidden="true"></span> Character drawings and abilities by Tina</p><a href="#home">Back to the beginning <span aria-hidden="true">↑</span></a></div>
+      </div>
+    </section>
+
+    <section id="gameplay" class="portfolio-section gameplay-section" aria-labelledby="gameplay-title"><div class="chapter-divider"><div class="container"><span class="chapter-number">03</span><span class="chapter-label">GAMEPLAY &amp; COOPERATION</span><span class="chapter-tail" aria-hidden="true"><i></i><i></i><i class="active"></i><i></i><i></i></span></div></div>
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span class="section-index">03</span> GAMEPLAY &amp; COOPERATION</p><h2 id="gameplay-title">Different abilities.<br><em>Shared progress.</em></h2></div><p>One character creates an opportunity.<br>The other turns it into a way forward.</p></div>
+        <p class="section-intro">Explore the three links in the cooperation chain. These are explanations of the game concept, not playable controls.</p>
+        <div class="cooperation-flow">
+          <details class="cooperation-card" open>
+            <summary><span class="step-topline">01 / CREATE AN OPPORTUNITY <span class="expand-mark" aria-hidden="true">+</span></span><img src="assets/tina_original/tomato-green-crop.png" width="450" height="515" alt="Tina's original green Tomato character study."><span class="step-heading">Tomato creates<br>a trampoline.</span><span class="step-cue">Explore this step</span></summary>
+            <div class="step-body"><p>Tomato sprays green juice onto the ground to create a bouncy platform, allowing Carrot to reach higher places.</p><p class="dependency"><strong>One helps the other:</strong> Carrot needs Tomato's trampoline to reach the star on the upper platform.</p></div>
+          </details>
+          <details class="cooperation-card">
+            <summary><span class="step-topline">02 / UNLOCK A NEW ABILITY <span class="expand-mark" aria-hidden="true">+</span></span><img src="assets/tina_original/carrot-crop.png" width="270" height="545" alt="Tina's original Carrot character study."><span class="step-heading">Carrot collects<br>the star.</span><span class="step-cue">Explore this step</span></summary>
+            <div class="step-body"><p>Carrot reaches the upper platform and collects a star power-up, unlocking Ground Pound. The new ability is not available before the star is collected.</p><p class="dependency"><strong>Support becomes progress:</strong> Tomato's help gives Carrot access to an ability that can open blocked routes.</p></div>
+          </details>
+          <details class="cooperation-card">
+            <summary><span class="step-topline">03 / OPEN A NEW ROUTE <span class="expand-mark" aria-hidden="true">+</span></span><img class="step-map" src="assets/tina_original/level1_original_map.jpg" width="2651" height="772" alt="Original Level 1 map showing the central rock barrier, underground coins and exit."><span class="step-heading">Carrot opens<br>the way forward.</span><span class="step-cue">Explore this step</span></summary>
+            <div class="step-body"><p>Carrot jumps back down and uses Ground Pound to open a tunnel to the left of the rocks. Carrot collects two coins underground and three on the far side.</p><p class="dependency"><strong>Different routes, one goal:</strong> Tomato bounces across the gap, collecting three coins on the left platform and four on the right. They need all 12 coins to escape together.</p></div>
+          </details>
+        </div>
+        <aside class="design-callout"><div><p class="eyebrow">WHY COOPERATION MATTERS</p><h3>Every ability helps a partner.</h3></div><div><p>Tomato creates movement opportunities, while Carrot opens blocked paths. Their different abilities encourage players to think about how one character's action helps the other.</p><p class="editorial-note">Editorial explanation of the confirmed mechanics, not a quotation from Tina.</p></div></aside>
+        <div class="section-bottom"><a class="source-link" href="assets/tina_original/level1_gameplay_notes.jpg" target="_blank" rel="noopener" data-artwork="Tina's original Gameplay Introduction">View original Gameplay Introduction ↗</a><a href="#level-map">Follow the Level 1 route ↓</a></div>
+      </div>
+    </section>
+
+    <section id="level-map" class="portfolio-section map-section" aria-labelledby="map-title"><div class="chapter-divider"><div class="container"><span class="chapter-number">04</span><span class="chapter-label">LEVEL 1 / INTERACTIVE MAP</span><span class="chapter-tail" aria-hidden="true"><i></i><i></i><i></i><i class="active"></i><i></i></span></div></div>
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span class="section-index">04</span> LEVEL 1 INTERACTIVE MAP</p><h2 id="map-title">A small level.<br><em>A shared solution.</em></h2></div><p>Original artwork, six places to explore.<br>Select a numbered marker to read<br>the mechanic behind that location.</p></div>
+        <div class="level-intro"><h3>Level 1: Garden Bed Tutorial</h3><p>A cooperative tutorial level where Tomato and Carrot combine their abilities to overcome obstacles, unlock Ground Pound, explore an underground route and reach the exit.</p><p class="editorial-note">Garden Bed Tutorial is a presentation subtitle. Tina's source identifies this as Part 1, the tutorial level.</p></div>
+        <div class="map-toolbar"><div class="segmented-control" data-map-controls hidden aria-label="Map version"><button type="button" data-map-view="annotated" aria-pressed="true">Annotated map</button><button type="button" data-map-view="original" aria-pressed="false">Original map</button></div><div class="map-tools"><button type="button" class="outline-button" data-enlarge-map hidden>Enlarge map</button><a class="source-link" href="assets/tina_original/level1_annotated_map.png" target="_blank" rel="noopener">Open full-size annotated original ↗</a></div></div>
+        <div class="map-workspace">
+          <div class="map-art-column">
+            <figure id="map-annotated-view"><div class="map-canvas"><img src="assets/tina_original/level1_annotated_map.png" width="2048" height="596" alt="Tina's annotated Level 1 map: start at left, green trampoline below the star, upper platforms separated by a gap, a Ground Pound point left of the central rock, underground route and coins, and exit at right.">
+              <div class="hotspot-layer" hidden>
+                <button class="map-hotspot" type="button" style="--x:20.5%;--y:67%" aria-label="1. Green Juice Trampoline" aria-controls="map-trampoline" aria-pressed="true">1</button>
+                <button class="map-hotspot" type="button" style="--x:26.2%;--y:14.7%" aria-label="2. Star Power-up" aria-controls="map-star" aria-pressed="false">2</button>
+                <button class="map-hotspot" type="button" style="--x:52%;--y:22.5%" aria-label="3. Upper Platform Gap" aria-controls="map-gap" aria-pressed="false">3</button>
+                <button class="map-hotspot" type="button" style="--x:28.2%;--y:70.5%" aria-label="4. Ground Pound Point" aria-controls="map-ground" aria-pressed="false">4</button>
+                <button class="map-hotspot" type="button" style="--x:40%;--y:86%" aria-label="5. Underground Route" aria-controls="map-underground" aria-pressed="false">5</button>
+                <button class="map-hotspot" type="button" style="--x:94%;--y:57%" aria-label="6. Exit" aria-controls="map-exit" aria-pressed="false">6</button>
+              </div></div><figcaption>Tina's original annotated map · Full composition preserved. Numbered markers are website annotations.</figcaption></figure>
+            <figure id="map-original-view"><img src="assets/tina_original/level1_original_map.jpg" width="2651" height="772" alt="Unannotated original Level 1 drawing with both protagonists at the start, a star above, central rocks, coins above and below ground, and the exit on the right."><figcaption>Original map · Compare the artwork with the annotated route.</figcaption></figure>
+            <p class="map-caption">The <strong>Start</strong> is at the far left. The central <strong>Rock Barrier</strong> blocks the ground path. Collect all 12 <strong>coins</strong> and reach the exit together.</p>
+            <p class="source-note"><strong>Reading the source:</strong> Tomato is pictured near the star, but the written introduction assigns star collection to Carrot. The explanations follow the written rules; the artwork is unchanged.</p>
+          </div>
+          <div class="map-panel" aria-label="Map location explanations">
+            <p class="map-panel-label">LOCATION / MECHANIC</p>
+<article class="map-info" id="map-trampoline" aria-labelledby="map-trampoline-title"><span class="location-number">01</span><h3 id="map-trampoline-title">Green Juice Trampoline</h3><dl><dt>What happens</dt><dd>Tomato sprays green juice onto the ground. Carrot uses the bouncy platform to reach the upper platform.</dd><dt>Who is involved</dt><dd>Tomato supports Carrot.</dd><dt>Why it matters</dt><dd>Carrot cannot make a trampoline. Reaching the star depends on the other character.</dd></dl></article>
+<article class="map-info" id="map-star" aria-labelledby="map-star-title"><span class="location-number">02</span><h3 id="map-star-title">Star Power-up</h3><dl><dt>What happens</dt><dd>Carrot collects the star on the left upper platform. This unlocks Ground Pound.</dd><dt>Who is involved</dt><dd>Carrot, after help from Tomato.</dd><dt>Why it matters</dt><dd>The star connects a movement challenge to a new route-opening ability.</dd></dl></article>
+<article class="map-info" id="map-gap" aria-labelledby="map-gap-title"><span class="location-number">03</span><h3 id="map-gap-title">Upper Platform Gap</h3><dl><dt>What happens</dt><dd>After the star is collected, Tomato makes another trampoline to reach the upper route, then uses another at the gap to cross to the other side.</dd><dt>Who is involved</dt><dd>Tomato.</dd><dt>Why it matters</dt><dd>Tomato collects three coins on the left platform and four on the right.</dd></dl></article>
+<article class="map-info" id="map-ground" aria-labelledby="map-ground-title"><span class="location-number">04</span><h3 id="map-ground-title">Ground Pound Point</h3><dl><dt>What happens</dt><dd>After collecting the star, Carrot jumps back down and uses Ground Pound on the marked ground to the left of the rocks.</dd><dt>Who is involved</dt><dd>Carrot.</dd><dt>Why it matters</dt><dd>The rocks stay in place. Carrot opens a tunnel beneath them to reach the underground coins.</dd></dl></article>
+<article class="map-info" id="map-underground" aria-labelledby="map-underground-title"><span class="location-number">05</span><h3 id="map-underground-title">Underground Route</h3><dl><dt>What happens</dt><dd>Carrot collects two coins in the tunnel and three more after returning to the surface.</dd><dt>Who is involved</dt><dd>Carrot explores below; Tomato uses the upper route.</dd><dt>Why it matters</dt><dd>The two roles support a shared goal without requiring both characters to follow the same path.</dd></dl></article>
+<article class="map-info" id="map-exit" aria-labelledby="map-exit-title"><span class="location-number">06</span><h3 id="map-exit-title">Exit</h3><dl><dt>What happens</dt><dd>The two characters work together to clear the obstacles and reach the exit on the right.</dd><dt>Who is involved</dt><dd>Tomato and Carrot.</dd><dt>Why it matters</dt><dd>Both routes matter. Tomato collects seven coins and Carrot collects five. They need all 12 to escape together.</dd></dl></article>
+
+            <p class="sr-only" id="map-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="route-overview"><p class="eyebrow">THE LEVEL IN FIVE STAGES</p><ol class="level-flow">
+          <li><span>01</span><h4>A blocked path</h4><p>A rock barrier blocks the ground route and sets up the need for cooperation.</p></li>
+          <li><span>02</span><h4>Create a trampoline</h4><p>Tomato creates green-juice support so Carrot can reach the upper platform.</p></li>
+          <li><span>03</span><h4>Collect the star</h4><p>Carrot collects the star on the left platform to unlock Ground Pound.</p></li>
+          <li><span>04</span><h4>Open the route</h4><p>Carrot uses Ground Pound at the marked point to access the underground path.</p></li>
+          <li><span>05</span><h4>Reach the exit</h4><p>Tomato collects seven coins above. Carrot collects five below and on the ground. They leave together.</p></li>
+        </ol></div>
+        <aside class="design-callout"><div><p class="eyebrow">PROPOSED RATIONALE</p><h3>Let the level introduce<br>the abilities.</h3></div><div><p>The barrier presents a shared problem. The trampoline introduces support; the star introduces an unlock. The rock and underground route give Carrot's ability a purpose, while the exit provides a common goal.</p><p class="editorial-note">An interpretation of the supplied design for Tina to review, not a claim about her personal intentions or playtesting.</p></div></aside>
+        <details class="source-details"><summary>Read the detailed sequence from Tina's Gameplay Introduction</summary><p>This is Part 1, the tutorial level of Farm Escape. A rock barrier blocks the ground path. The green Tomato can spray green juice onto the ground to create a bouncy trampoline. Carrot jumps on this trampoline to reach the upper platform and collect the star. Picking up the star unlocks Carrot's ground pound ability. After that, the green Tomato sprays another green juice trampoline and jumps onto it, then leaps forward across the upper platform. At the gap, it uses another trampoline to jump to the other side, collecting coins along the way. Carrot then uses ground pound to open the underground route. Carrot travels below to collect underground coins. The two characters work together to clear obstacles and reach the exit.</p><a class="source-link" href="assets/tina_original/level1_gameplay_notes.jpg" target="_blank" rel="noopener" data-artwork="Tina's original Gameplay Introduction">View the unchanged source sheet ↗</a></details>
+        <div class="section-bottom"><p>Map exploration · Not a game simulation</p><a href="#process">Explore the creative process ↓</a></div>
+      </div>
+    </section>
+
+    <section id="process" class="portfolio-section process-section" aria-labelledby="process-title"><div class="chapter-divider"><div class="container"><span class="chapter-number">05</span><span class="chapter-label">CREATIVE PROCESS &amp; REFLECTION</span><span class="chapter-tail" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="active"></i></span></div></div>
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span class="section-index">05</span> CREATIVE PROCESS &amp; REFLECTION</p><h2 id="process-title">From a character<br><em>to a shared world.</em></h2></div><p>Original sketches, mechanics and maps.<br>A record of the concept in development.</p></div>
+        <p class="section-intro">Concept → Character Design → Game Mechanics → Level Design → Reflection</p>
+        <p class="editorial-note process-context">The sequence below connects the supplied studies by design topic. “Early Study” and “Revised Concept” identify versions; exact creation dates are not inferred. Select an artwork to inspect the original.</p>
+        <article class="process-row"><div class="process-copy"><p class="eyebrow">01 / CONCEPT</p><h3>Two vegetables.<br>One shared escape.</h3><p>Two vegetables with different abilities must cooperate to escape a farm. The early character drawing introduces Carrot and Tomato; the scene study places the concept in a bright, hand-drawn world.</p><span class="study-tag">Original concept &amp; illustration</span></div><div class="study-pair">
+          <figure><a href="assets/tina_original/early_character_concepts.jpg" target="_blank" rel="noopener" data-artwork="Early Study — character concepts"><img src="assets/tina_original/early_character_concepts.jpg" width="1350" height="1080" loading="lazy" alt="Early hand-drawn Carrot and Tomato character concepts with handwritten names."></a><figcaption>Early Study · Character concepts ↗</figcaption></figure>
+          <figure><a href="assets/tina_original/scene.jpg" target="_blank" rel="noopener" data-artwork="Original environment study"><img src="assets/tina_original/scene.jpg" width="2360" height="1640" loading="lazy" alt="Tina's scene painting showing Carrot, a star and coins among large tree trunks."></a><figcaption>Environment study · Original illustration ↗</figcaption></figure>
+        </div></article>
+        <article class="process-row"><div class="process-copy"><p class="eyebrow">02 / CHARACTER DESIGN</p><h3>Shape becomes role.</h3><p>The character sheets connect each protagonist to different abilities. Tomato provides support through juice; Carrot focuses on movement and route opening.</p><p class="editorial-note">Original sheets include wider concept notes. The current Level 1 sequence is explained above.</p></div><div class="study-pair character-sheets">
+          <figure><a href="assets/tina_original/character_tomato-source.jpg" target="_blank" rel="noopener" data-artwork="Revised Concept — Tomato character sheet"><img src="assets/tina_original/character_tomato-source.jpg" loading="lazy" alt="Original Tomato character sheet with green and red forms and handwritten ability descriptions."></a><figcaption>Revised Concept · Tomato role sheet ↗</figcaption></figure>
+          <figure><a href="assets/tina_original/character_carrot-source.jpg" target="_blank" rel="noopener" data-artwork="Revised Concept — Carrot character sheet"><img src="assets/tina_original/character_carrot-source.jpg" loading="lazy" alt="Original Carrot character sheet describing triple jump, burrowing and star-unlocked Ground Pound."></a><figcaption>Revised Concept · Carrot role sheet ↗</figcaption></figure>
+        </div></article>
+        <article class="process-row"><div class="process-copy"><p class="eyebrow">03 / GAME MECHANICS</p><h3>Abilities make<br>cooperation possible.</h3><p>The mechanics sketch explores jumping, juice and transformation. The confirmed tutorial selects a focused chain: trampoline → star → Ground Pound → underground route.</p><p class="editorial-note">Early mechanics are process evidence, not extra Level 1 requirements.</p></div><div class="study-pair mechanics-studies">
+          <figure><a href="assets/tina_original/early_mechanics_sketch.jpg" target="_blank" rel="noopener" data-artwork="Early Study — mechanics sketch"><img src="assets/tina_original/early_mechanics_sketch.jpg" width="1554" height="1080" loading="lazy" alt="Original mechanics sketch with Carrot jump studies, Tomato green and red forms, and juice shapes."></a><figcaption>Early Study · Mechanics exploration ↗</figcaption></figure>
+          <figure class="video-study"><video controls preload="metadata" playsinline aria-label="Tina's original short Tomato transformation study"><source src="assets/tina_original/tomato_transformation_original.mp4" type="video/mp4"><a href="assets/tina_original/tomato_transformation_original.mp4">Open original animation</a></video><figcaption>Original Tomato transformation study · Short animation, not game footage. <a href="assets/tina_original/tomato_transformation_original.mp4" target="_blank" rel="noopener">Open video ↗</a></figcaption><p class="editorial-note">Visual description: a short study of Tomato changing between green and red forms. Playback is optional; the mechanics are explained in text.</p></figure>
+        </div></article>
+        <article class="process-row"><div class="process-copy"><p class="eyebrow">04 / LEVEL DESIGN</p><h3>Give each ability<br>a place to matter.</h3><p>The original map places a barrier between the characters and the exit. The annotated map identifies the trampoline, star, gap and underground route that connect character abilities to that layout.</p><a class="source-link" href="#level-map">Return to the interactive map ↑</a></div><div class="map-studies">
+          <figure><a href="assets/tina_original/level1_original_map.jpg" target="_blank" rel="noopener" data-artwork="Level 1 — original map"><img src="assets/tina_original/level1_original_map.jpg" width="2651" height="772" loading="lazy" alt="Original Level 1 map before the route labels were added."></a><figcaption>Original map · Scene and obstacles ↗</figcaption></figure>
+          <figure><a href="assets/tina_original/level1_annotated_map.png" target="_blank" rel="noopener" data-artwork="Level 1 — annotated route map"><img src="assets/tina_original/level1_annotated_map.png" width="2048" height="596" loading="lazy" alt="Annotated version of the same Level 1 map showing the named locations and routes."></a><figcaption>Annotated map · Mechanics and route ↗</figcaption></figure>
+        </div></article>
+        <article class="logo-evolution"><div><p class="eyebrow">VISUAL IDENTITY / ORIGINAL → WEBSITE ADAPTATION</p><h3>A name for the adventure.</h3><p>The original “Escape from Farm” logo study led to the approved website title “Farm Escape”. Tina's colored shapes and decorations remain; title typography and background preparation are Codex-assisted.</p></div><figure><a href="assets/tina_original/intro_home-source.jpg" target="_blank" rel="noopener" data-artwork="Original Home and logo study"><img src="assets/derived/tina-logo-source-crop.png" width="751" height="273" loading="lazy" alt="Tina's original Escape from Farm hand-drawn logo."></a><figcaption>Tina's original logo study ↗</figcaption></figure><figure><img src="assets/derived/farm-escape-logo.png" width="751" height="273" loading="lazy" alt="Approved Farm Escape website logo adapted from Tina's original shapes."><figcaption>Approved website adaptation</figcaption></figure></article>
+        <section id="reflection" class="reflection-block" aria-labelledby="reflection-title"><div><p class="eyebrow">05 / REFLECTION</p><h3 id="reflection-title">Connecting characters<br>and level design.</h3><p class="review-label">Tina's confirmed draft<br>Final wording review pending</p><p class="editorial-note">Reproduced from the v1.1 Desktop Only specification, section 07.</p></div><blockquote><p>In this project, I wanted to create a cute co-op game where each character has a clear personality and gameplay role. I chose a carrot and a tomato because their shapes are simple, funny, and easy to turn into game mechanics. Tomato became a support character who creates trampolines and shoots juice, while Carrot became a movement character who can jump, burrow, and break rocks. Through this project, I learned how to connect character design with level design. If I continue developing the game, I would add more levels, enemies, and interactive animations.</p><footer>— Tina · Confirmed draft</footer></blockquote></section>
+        <aside class="future-development"><figure><a href="assets/tina_original/enemies.jpg" target="_blank" rel="noopener" data-artwork="Future Development — Enemy Concepts"><img src="assets/tina_original/enemies.jpg" width="2164" height="2229" loading="lazy" alt="Tina's original Bird and Mouse enemy concept sheet, reserved for future development."></a></figure><div><p class="eyebrow">LOOKING AHEAD</p><h3>Future Development — Enemy Concepts</h3><p>Bird and Mouse are original concepts for possible future development. They are not implemented enemies and are not part of Level 1's required cooperation sequence.</p><a class="source-link" href="assets/tina_original/enemies.jpg" target="_blank" rel="noopener" data-artwork="Future Development — Enemy Concepts">View original concept sheet ↗</a></div></aside>
+        <div class="contribution-grid" aria-label="Project contributions"><div><p class="eyebrow">TINA</p><h3>Original creation</h3><p>Original game concept, character design, illustrations, mechanics, level design and artwork.</p></div><div><p class="eyebrow">CODEX-ASSISTED DEVELOPMENT</p><h3>Website &amp; technical support</h3><p>Website UI/UX layout, frontend implementation and technical assistance. English presentation and approved logo typography adaptations are identified separately from the original drawings.</p></div><div><p class="eyebrow">FAMILY</p><h3>Editorial &amp; project review</h3><p>Scope decisions, source confirmation and review of content and presentation. This is one project within a broader portfolio.</p></div></div>
+        <div class="section-bottom"><p>Game Design Concept &amp; Interactive Portfolio Prototype · Not a playable game</p><a href="#home">Back to top ↑</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="wordmark" href="#home">farm escape<span class="wordmark-dot" aria-hidden="true">.</span></a><p>Carrot &amp; Tomato <span aria-hidden="true">/</span> A game design concept by Tina, 2026.</p></div>
+      <div class="footer-right"><p>Game Design Concept &amp; Interactive Portfolio Prototype.<br>Not a playable game. <a href="#home">Back to top ↑</a></p><p>Original creation: Tina. Website UI/UX &amp; frontend: Codex-assisted.<br>Editorial and project review: family. One project within a broader portfolio.</p></div>
+    </div>
+  </footer>
+
+  <dialog id="map-dialog" class="art-dialog" aria-labelledby="art-dialog-title">
+    <div class="dialog-toolbar"><h2 id="art-dialog-title">Original artwork</h2><div><button type="button" class="outline-button" data-art-zoom aria-pressed="false">Actual size</button><button type="button" class="outline-button" data-art-close autofocus>Close</button></div></div>
+    <p class="dialog-help">Original artwork, unchanged. Use Actual size to inspect details; scroll inside the image. Press Escape to close.</p>
+    <div class="dialog-scroll" tabindex="0" aria-label="Scrollable original artwork"><img class="dialog-image" alt=""></div>
+  </dialog>
+</body>
+</html>
